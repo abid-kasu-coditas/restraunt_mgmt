@@ -1,0 +1,31 @@
+#Spring Application
+
+server:
+  port: 8080
+
+
+spring:
+  application:
+    name: restraunt_mgmt
+
+  # Datasource
+  datasource:
+    url: "jdbc:mysql://localhost:3306/restraunt_database?createDatabaseIfNotExist=true"
+    username: abid
+    password: asdf
+
+  # Jpa
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.MySQLDialect
+app:
+  jwt:
+    secret: "dGhpc0lzQVZlcnlMb25nU2VjcmV0S2V5Rm9ySldUVG9rZW5HZW5lcmF0aW9uVGhhdElzQXRMZWFzdDUxMkJpdHNMb25nRm9ySFM1MTJBbGdvcml0aG1TZWN1cml0eQ"
+    access-token-expiry-ms: 900000        # 15 minutes
+    refresh-token-expiry-ms: 604800000    # 7 days
+
